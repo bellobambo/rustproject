@@ -1,0 +1,14 @@
+commands : sol commands
+
+
+sol version: solana --version
+get sol address: solana address
+get sol config: solana config get
+config to localhost: solana config set --url localhost
+sol validator: solana-test-validator
+solana local balance : solana balance
+
+create anchor program: anchor init counter
+
+
+test validator: anchor test --skip-local-validator
