@@ -12,3 +12,9 @@ create anchor program: anchor init counter
 
 
 test validator: anchor test --skip-local-validator
+
+deploy: anchor test --skip-local-validator
+
+change deployment network : solana config set --url devnet
+
+solana airdrop  : solana airdrop 2

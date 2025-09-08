@@ -8,11 +8,14 @@ skip-lint = false
 [programs.localnet]
 counter = "BzhVEwCYx8Emxu7J2R3Jpajk6sJEQQRX3gDVhWtxsHAw"
 
+[programs.devnet]
+counter = "BzhVEwCYx8Emxu7J2R3Jpajk6sJEQQRX3gDVhWtxsHAw"
+
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
